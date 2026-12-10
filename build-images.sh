@@ -18,8 +18,7 @@ reponame="suitecrm"
 # renovate: datasource=npm packageName=corepack
 corepack_version=0.36.0
 # renovate: datasource=docker packageName=docker.io/library/mariadb
-MARIADB_VERSION=11.4.13
-
+MARIADB_VERSION=11.8.10
 # SuiteCRM application image, built from the official SuiteCRM release on the
 # official PHP image (suitecrm/Containerfile): no maintained official SuiteCRM
 # image exists, and docker.io/bitnamilegacy/suitecrm no longer gets updates.
