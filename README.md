@@ -120,3 +120,14 @@ Application documentation: https://docs.suitecrm.com/
 ## License
 
 GPL-3.0-or-later. See [LICENSE](LICENSE).
+
+## Metrics
+
+`imageroot/bin/export-metrics` exports Prometheus metrics through the NS8 node
+exporter (run every 5 minutes, no HTTP port is opened): `suitecrm_module_info`,
+`suitecrm_module_configured`, `suitecrm_containers_running` and
+`suitecrm_containers_total`.
+
+Metrics are on by default. Disable them per instance with
+`redis-exec HSET module/<module_id>/metrics enabled 0`, re-enable with
+`enabled 1`; `METRICS_ENABLED=0` in the module environment also disables them.
